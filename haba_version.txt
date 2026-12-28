@@ -1,0 +1,4 @@
+version=1.2
+url=https://raw.githubusercontent.com/folkwatanuoo/haba-update/main/HABA_Setup_V1.2.exe
+notes=
+sig=zEcgSUNer6M1nNx25ln9NYYAUzwgv8l9rqj8paqJskmey6BjXiqdfNY0v0CwwurfGsAKOWgJLW4oA9z6P0X0FA==
