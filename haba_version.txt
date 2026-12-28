@@ -1,4 +1,4 @@
-version=1.3
-url=https://raw.githubusercontent.com/folkwatanuoo/haba-update/main/HABA_Setup_V1.3.exe
-notes=
-sig=dhyXPn0Kp+LXkRRZLqYUr3r9qznkqg2BJo/rvA42KMbQlfS+ywA4v87d8J0BN7YE1VZG803NgKm9gQAcYeX0lQ==
+version=1.4
+url=https://raw.githubusercontent.com/folkwatanuoo/haba-update/main/HABA_Setup_V1.4.exe
+notes=โตเซือ......อ้ายโลดหำ
+sig=zO/Hn0AQyzPhkrDxVRnXmkcu7YlyGlKWrw1t4AnGMZ6mnH+fINJHYAnRMPTrTK9B/M7VREY0ud2M29l40n0lOQ==
